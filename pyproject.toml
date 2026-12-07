@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dmarc-report-reader"
+version = "0.1.0"
+description = "Turn DMARC aggregate report files into a readable summary."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "IOANK LTD" }]
+
+[project.urls]
+Homepage = "https://ioank.com/email-check"
+Source = "https://github.com/ioank/dmarc-report-reader"
+
+[project.scripts]
+dmarc-report-reader = "dmarc_report_reader.cli:main"
